@@ -2,7 +2,41 @@ This is where we create stories about each meeting so that we know what we are t
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 
-## Next meeting: TBC
+## Next meeting: 14 Sep, 10am to 11am
+
+## 25 July, 3pm to 4pm
+
+### Actions:
+
+- Luke to add to the Jiscmail list about his Beeline + equations experiments.
+- Mark MaCallum, Codemantra, will provide answers to questions via Lilian.
+- Shazia to consider creating some dummy material that can be shared that shows their conversion process from LaTeX to RMD and share with the group.
+- Lilian to collect examples and a pool of resources that we can ask suppliers to test with to showcase capabilities.
+
+### Meeting notes:
+
+- We welcomed new members Thomas O’Shaughnessy (University of Limerick), Joshua Lim (University of Bath) and Jacob Bennett-Woolf (University of Glasgow)
+- Also in attendance were Mark MacCallum (CodeMantra) and Alistair McNaught (McNaught Consultancy).
+
+**Codemantra demo**
+
+Codemantra does bulk remediation of PDFs and wanted to demonstrate their maths conversion capability. Luke suggests Power Automate as another possible supplier if people are interested. Codemantra is about to sign a CHEST agreement for their [[AccessibilityInsight](https://www.chest.ac.uk/call-for-interest/)](https://www.chest.ac.uk/call-for-interest/) platform. The platform can take most common inputs and add ALT text to them. Library staff should be consulted if any material is not written by the academic.
+
+**Shazia and Jacob, Glasgow: A LaTeX to RMD automation system**
+
+Shazia had some success using Pandoc to convert LaTeX to R MarkDown (RMD) last summer. An intern (Jacob) was tasked with converting the bulk of L1 and 2 materials and he created an automation plan using a script in PowerShell (could also run a script in a different language) to ‘find and replace’ for things like side notes that work differently.
+
+Shazia will see about creating some generic materials that can be supplied along with the script and instructions that we can add to our Github for others to try.
+
+**Demo and test materials**
+
+We agreed it would be good to have one set of materials that we could test various processes or tools with so we can better compare the outcomes. Lilian to coordinate.
+
+**TALMO (Teaching and Learning Maths Online)** 
+
+Call for proposals for the 22/23 academic year. Members were happy to be included to run a workshop session on accessible maths. Jenny to coordinate.
+
+We ran out of time for member updates so will prioritise these next meeting.
 
 ## 20 June, 3pm to 4pm
 ### Actions:
