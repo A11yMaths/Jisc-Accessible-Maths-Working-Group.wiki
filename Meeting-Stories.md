@@ -12,7 +12,7 @@ The aim of this group is to progress accessible mathematical material across the
 
 ### Meeting notes:
 
-- We’ve updated our [Github repository.](https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/README.md)(https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/README.md)
+- We’ve updated our [Github repository.](https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/README.md)
 - David shared his workflow on using [R Markdown](https://rmarkdown.rstudio.com/) (RMD)to create accessible maths documents.
     - Captions or alt text can be added in the R environment with an R block.
     - You can easily call a LaTeX environment and include LaTeX.
