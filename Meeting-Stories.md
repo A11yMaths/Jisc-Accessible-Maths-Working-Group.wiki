@@ -47,11 +47,11 @@ Can we start to pressure suppliers about the accessibility of their systems?
 
 ### Member updates:
 
-#### UCL
+**UCL**
 
 Ben is working with Pocklington Trust to tweak guidance based on student feedback on issues with STEM resources. This will be a useful complement to the work of this group, trying to address the staff skills gap in creating accessible STEM resources.
 
-#### York
+**York**
 
 - [An accessible maths journey at the University of York (with Texthelp)](https://docs.google.com/document/d/1PLPtcycT8n24ofva6-9MuNawdXbKGQEj8Q_ExnriBs0/edit#heading=h.h9n8eorhht45)
  - narratives from a blind maths student, a tutor, a transcriber, a learning technologist and a commercial supplier.
@@ -115,49 +115,49 @@ We ran out of time for member updates so will prioritise these next meeting.
 - The new [JISC mailing list](http://jiscmail.ac.uk/accessible-maths) has been set up and is gaining members. We discussed how to encourage participation and encourage members to ask questions.
 
 ### Member updates:
-#### York
+**York**
 * [Mathpix](https://mathpix.com/) is quite effective for transcription. Converts PDF to markdown format.
 * About to start another round of digital accessibility STEM internships.
 * Will work on transcription guidance for maths materials
 
-#### Bath
+**Bath**
 * The Maths Resource Centre receive funding to support the maths department making resources accessible. They put out a survey each year to ask where staff are up to (I don't need help - I need help from MASH to get things done). This leads to training.
 * Use a range of solutions where appropriate. Markdown, lwarp, pretex etc. Computer science work in html.
 * There are university communities of practice in Teams on Bookdown and TEL for STEM.
 * There are some things that from LaTeX that MathJax can't render which are noted in the [MathJax docs](https://docs.mathjax.org/en/v2.7-latest/tex.html) [Tree of Math](https://www.onemathematicalcat.org/MathJaxDocumentation/TeXSyntax.htm) has a useful page that some people prefer to use. Currently using V2.7 of MathJax because it is the most accessible version.  
 
-#### Sheffield
+**Sheffield**
 * Did some [guidance updates ](https://github.com/A11yMaths/AccessibilityResources/wiki/University-of-Sheffield-Guidance)in response to working with students. Looking at getting better information about students views of maths accessibility. 
 * A couple of people from [MEI](https://mei.org.uk/) came to the last maths and stats digital accessibility group and hoping someone might join this group.
 * Looking at gathering feedback about what really matters to students with accessible maths. Would be interested in whether anyone else done any surveys of students about what they currently use/find useful/would like?
 
-#### University College London (UCL)
+**University College London (UCL)**
 * Some solutions are too advances for some lecturers eg Pandoc so working on finding the minimum you can to for accessibility - to recommend to lecturers. 
 * Working with the Thomas Pocklington Trust to develop some minimum standards for designing ​accessible STEM content so it would be great to collaborate on this with the group? 
 
-#### Glasgow
+**Glasgow**
 * Shazia has been asked to look at the digital accessibility of materials. A student is working with her to use RMD a written a programme to automate that process. Some lecturers use fancy stylesheets with LaTeX. Colleagues in Engineering using LaTeX. 
 * No overview but someone in IT looks at the accessibility of Moodle sites.
 
-#### Glasgow Caledonia University (GCU)
+**Glasgow Caledonia University (GCU)**
 * No overview of maths accessibility at GCU.
 * Learning technologists at GCU have converted whole lecture courses in the past by manually creating html web pages using mathjax to render. Others still using PDFs, using Ally to check and generate scores. 
 * Experienced with axessibility package, latex. KnitR, RMD, updating materials into Bookdown. Bootstrap. Html and PDF simultaneously. Nice latex style sheet. 
 
-#### Brickfield
+**Brickfield**
 * Very few accessibility conferences have presentations on accessible maths. 
 * Will try to design a way to provide people with the free accessible checker tool he provides. A way to show accessible maths.
 
-#### Edinburgh
+**Edinburgh**
 * Mathematics, physics and astronomy are looking to employing a learning technologist at the end of summer. Not aware of what other departments may be doing.
  
-#### Aberdeen
+**Aberdeen**
 * Internal funding with Comp Science, pursuing research project. To raise awareness to staff on what is available and provide senior management with information.  
 * Looking at getting Scottish wide funding to raise awareness and provide guidance and training for staff. 
 * People looking into accessibility don’t know about maths and latex. Those using latex no time to look into accessibility. Research papers and grant applications also written in latex. Generated interest though the funding. 
 * Exploring 4 different ways of converting latex. LaTexML and Coursebuilder/Chirun. Staff feedback and student feedback research projects.
 
-#### Brighton
+**Brighton**
 * A new learning technologist for STEM has been recruited who has a background in accessibility. 
 
 ## 16 May 2022, 3pm to 4pm via Zoom
