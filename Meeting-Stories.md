@@ -24,7 +24,6 @@ The aim of this group is to progress accessible mathematical material across the
     - If the output is hosted online, search works across the whole ‘document’.
     - Gitbook has very good built-in accessibility settings.
     - The PDF button in Gitbook is automatically generated.
-    - Disadvantage is there is no easy way to number theorems. (David, is this page relevant to what you said about numbering/formatting theorems?).
     - The CSS for the buttons in Gitbook need adjusting to meet WCAG 2.1 AA.
 - Morgiane switches to PDFLaTeX for output from R rather than xeLaTeX as some equations will not render properly in PDF.
 
