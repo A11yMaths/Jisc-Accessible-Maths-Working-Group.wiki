@@ -2,8 +2,75 @@ This is where we create stories about each meeting so that we know what we are t
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 
-## Next meeting: 14 Sep, 10am to 11am
+## 14 Sep, 10am to 11am
+### Actions:
 
+- David will adjust the CSS for gitbook output so the icons meet WCAG 2.1 AA standards.
+    - Work to distil the workflows DH has shown into step by step guides and explanations so that academics who use LaTeX can follow.
+- Jenny will send email round about [[TALMO](https://docs.google.com/document/d/1Rs7wjMmgis4XFkIV_XUpgbl5RUqD8ZIQr7r-BpzJU-U/edit)](https://docs.google.com/document/d/1Rs7wjMmgis4XFkIV_XUpgbl5RUqD8ZIQr7r-BpzJU-U/edit) and submit proposal on our behalf.
+- Consider how we start to pressure suppliers about the accessibility of their systems.
+
+### Meeting notes:
+
+- We’ve updated our [[Github repository.](https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/README.md)](https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/README.md)
+- David shared his workflow on using [[R Markdown](https://rmarkdown.rstudio.com/)](https://rmarkdown.rstudio.com/) (RMD)to create accessible maths documents.
+    - Captions or alt text can be added in the R environment with an R block.
+    - You can easily call a LaTeX environment and include LaTeX.
+    - CSS controls the look of the output and can easily be adjusted.
+    - You can tell LaTeX not to float the pictures so they appear where you want them.
+    - Bootstrap output contains a nice menu and sub-menus that work well in mobile too.
+    - Equations can be rendered with Mathjax or MathML. Mathjax knows how to spread long equations across lines in HTML.
+    - You can use embedded video but tell RMD to not include it for print.
+    - If the output is hosted online, search works across the whole ‘document’.
+    - Gitbook has very good built-in accessibility settings.
+    - The PDF button in Gitbook is automatically generated.
+    - Disadvantage is there is no easy way to number theorems. (David, is this page relevant to what you said about numbering/formatting theorems?).
+    - The CSS for the buttons in Gitbook need adjusting to meet WCAG 2.1 AA.
+- Morgiane switches to PDFLaTeX for output from R rather than xeLaTeX as some equations will not render properly in PDF.
+
+![Bookdown output formats like pdf, epub and html are shown in the code with xelatex as the latex engine.](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/df0dbb18-610f-405b-89fb-cc39221f7809/Untitled.png)
+
+Bookdown output formats like pdf, epub and html are shown in the code with xelatex as the latex engine.
+
+### **TALMO workshop ideas were discussed.**
+
+- David: a version of the presentation he’s just done.
+- Lilian: UoY student interns and the work they’ve done.
+- Cordelia, UoY: Visual bias in assessments.
+- Jenny: Jupyter notebook - useful for coders?
+- Ben: How to add good alt text. Ben will ask [[Huw Alexander](mailto:huw@textboxdigital.com)](mailto:huw@textboxdigital.com).
+- Morgiane: Geogebra v Desmos.
+- Jim Tyson + Ben: Student feedback on resources and how to get started with accessible documents.
+- Discussion space for people during the session.
+
+### Suppliers and accessibility
+
+Can we start to pressure suppliers about the accessibility of their systems?
+
+### Member updates:
+
+#### UCL
+
+Ben is working with Pocklington Trust to tweak guidance based on student feedback on issues with STEM resources. This will be a useful complement to the work of this group, trying to address the staff skills gap in creating accessible STEM resources.
+
+#### York
+
+- [[An accessible maths journey at the University of York (with Texthelp)](https://docs.google.com/document/d/1PLPtcycT8n24ofva6-9MuNawdXbKGQEj8Q_ExnriBs0/edit#heading=h.h9n8eorhht45)](https://docs.google.com/document/d/1PLPtcycT8n24ofva6-9MuNawdXbKGQEj8Q_ExnriBs0/edit#heading=h.h9n8eorhht45)
+ - narratives from a blind maths student, a tutor, a transcriber, a learning technologist and a commercial supplier.
+- About to start another round of digital accessibility STEM internships.
+
+**Guides**
+
+- [[Checklist for graphs and images](https://docs.google.com/document/d/1Fs1I1-Wypx8ZsSmvT60Btr_1AELwoj1kSADfOSiD3XQ/edit?usp=sharing)](https://docs.google.com/document/d/1Fs1I1-Wypx8ZsSmvT60Btr_1AELwoj1kSADfOSiD3XQ/edit?usp=sharing)
+- [[Captioning guide for mathematical material](https://docs.google.com/document/d/1xTZnp9_IgpS5EnzLZ61midBkjLVuInjaMaHb73_pS2Q/edit?usp=sharing)](https://docs.google.com/document/d/1xTZnp9_IgpS5EnzLZ61midBkjLVuInjaMaHb73_pS2Q/edit?usp=sharing)
+- [[Updated our accessible equations primer.](http://bit.ly/eaccess-equations)](http://bit.ly/eaccess-equations)
+- [[Differences between Desmos and Geogebra](https://docs.google.com/document/d/14LxNNolVCfz-Fp0HtRutCidAkH0ukjyrDM5MAeg8Qfc/edit?usp=sharing)](https://docs.google.com/document/d/14LxNNolVCfz-Fp0HtRutCidAkH0ukjyrDM5MAeg8Qfc/edit?usp=sharing)
+
+All feedback welcome to improve the guides!
+
+Something suppliers can ‘convert’ to show how good their workflow is
+
+[[Pdf version](https://drive.google.com/file/d/1JDBKh7tMhdUB7LbhK9U1HkeWyMQ6A4m5/view?usp=sharing)](https://drive.google.com/file/d/1JDBKh7tMhdUB7LbhK9U1HkeWyMQ6A4m5/view?usp=sharing), [[overleaf version](https://www.overleaf.com/9672911423hnfbqwzyrcsg)](https://www.overleaf.com/9672911423hnfbqwzyrcsg)
 ## 25 July, 3pm to 4pm
 
 ### Actions:
