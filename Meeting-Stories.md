@@ -28,7 +28,7 @@ The aim of this group is to progress accessible mathematical material across the
     - The CSS for the buttons in Gitbook need adjusting to meet WCAG 2.1 AA.
 - Morgiane switches to PDFLaTeX for output from R rather than xeLaTeX as some equations will not render properly in PDF.
 
-![Bookdown output formats like pdf, epub and html are shown in the code with xelatex as the latex engine.](/blob/main/images/bookdown.png)
+![Bookdown output formats like pdf, epub and html are shown in the code with xelatex as the latex engine.](https://github.com/A11yMaths/JISC-Accessible-Maths-Working-Group/blob/main/images/bookdown.png)
 
 ### **TALMO workshop ideas were discussed.**
 
