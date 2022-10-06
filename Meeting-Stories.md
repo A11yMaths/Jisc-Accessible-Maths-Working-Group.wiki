@@ -1,6 +1,7 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next meeting. 
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
+[View our meetings Youtube channel.](https://www.youtube.com/playlist?list=PLb_bMqsQSOIoU9AyVRYCK69ufYmOwoLmr)
 
 ## 14 Sep, 10am to 11am
 ### Actions:
