@@ -29,7 +29,7 @@ Starting a project with the MASH team and maths department to gather student vie
 Installing Chirun in docker containers working with [Christian Lawson-Perfect](mailto:christian.perfect@newcastle.ac.uk). 
 Looking at trying to bring it up at Blackboard as it’s been on their roadmap at 6 months plus for quite some time.
 
-** Brighton**
+**Brighton**
 Tucker and Jill - hopes someone in the LT team will be given more responsibility for STEM support.
 
 **LSE**
