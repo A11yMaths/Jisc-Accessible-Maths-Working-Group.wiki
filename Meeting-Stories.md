@@ -6,6 +6,7 @@ The aim of this group is to progress accessible mathematical material across the
 ## 14 Nov, 3 - 4 pm
 ### Actions:
 - Provide Ben and George with feedback on the [minimum standards site]( https://www.makethingsaccessible.com/guides/accessible-stemm-introduction)
+- Next meeting 16 Jan, Monday, 3pm to 4pm. Suggestion from Luke is to bring an academic/transcriber/student along
 
 
 ### Meeting notes:
