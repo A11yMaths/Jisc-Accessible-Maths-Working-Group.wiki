@@ -3,6 +3,40 @@ This is where we create stories about each meeting so that we know what we are t
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 [View our meetings Youtube channel.](https://www.youtube.com/playlist?list=PLb_bMqsQSOIoU9AyVRYCK69ufYmOwoLmr)
 
+## 14 Nov, 3 - 4 pm
+### Actions:
+- Provide Ben and George with feedback on the [minimum standards site]( https://www.makethingsaccessible.com/guides/accessible-stemm-introduction)
+
+
+### Meeting notes:
+Welcome to Kerry Vandersteen a learning technologist at LSE supporting inclusive education who has joined the group.
+The proposal for a TALMO workshop has been accepted and this will be running on a Wednesday afternoon in March date and full program TBC. 
+## Member updates:
+
+**UCL/UWE**
+Ben (UCL) and George (UWE) have been working on minimum standards for accessibility. This has involved work with Jim Tyson (UCL) + Thomas Pocklington Trust (young people in STEM education) to test these standards.
+They would be be glad to have feedback (see action above) or contributions (email b-watson@ucl.ac.uk and g.rhodes3@westminster.ac.uk)
+
+**York**
+7 Nov webinar was well attended, thank you. [Feedback please!](https://forms.gle/D2ruDS3gt3MdfvRx6) Recording will be added to [PDLT webinars page](https://elearningyork.wpcomstaging.com/lunchtime-webinar-series/).
+Updated [accessible equations website.](http://bit.ly/eaccess-equations2) User stories has new article from Cordelia.
+Store of diagrams etc on [Charts, graphs and images](https://xerte.york.ac.uk/play.php?template_id=2036#charts)
+
+**Sheffield**
+Starting a project with the MASH team and maths department to gather student views about what they want and need from digital accessibility 2 parts. Part 1, what is currently working or not. Part 2, trying out the same resources in different formats and reviewing.
+
+**Southampton**
+Installing Chirun in docker containers working with [Christian Lawson-Perfect](mailto:christian.perfect@newcastle.ac.uk). 
+Looking at trying to bring it up at Blackboard as it’s been on their roadmap at 6 months plus for quite some time.
+
+** Brighton**
+Tucker and Jill - hopes someone in the LT team will be given more responsibility for STEM support.
+
+**LSE**
+Early on in the process, working on how to engage the academic staff.
+Using [YuJa](https://www.yuja.com/panorama/) panorama with moodle. They have some STEM options for alternative formats that they are hoping to test out
+
+
 ## 14 Sep, 10am to 11am
 ### Actions:
 
