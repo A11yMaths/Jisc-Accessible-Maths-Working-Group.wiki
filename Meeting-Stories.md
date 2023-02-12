@@ -66,7 +66,7 @@ Lilian has introduced a disabled student to [[Mathpix](http://mathpix.com/)](htt
 ### Meeting notes:
 Welcome to Kerry Vandersteen a learning technologist at LSE supporting inclusive education who has joined the group.
 The proposal for a TALMO workshop has been accepted and this will be running on a Wednesday afternoon in March date and full program TBC. 
-## Member updates:
+### Member updates:
 
 **UCL/UWE**
 Ben (UCL) and George (UWE) have been working on minimum standards for accessibility. This has involved work with Jim Tyson (UCL) + Thomas Pocklington Trust (young people in STEM education) to test these standards.
