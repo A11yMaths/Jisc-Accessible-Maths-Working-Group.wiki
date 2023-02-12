@@ -37,23 +37,23 @@ The ability to output problems only or a problems and solutions file by just cha
 
 ### Member updates:
 
-#### Sheffield
+**Sheffield**
 
 Jenny is doing a research project with their maths department and disabled students to find out what they like and why. Please share any headlines with Jenny if you are doing similar surveys.
 
-### Newcastle
+**Newcastle**
 
 Christian reviewed PreTeXt which is a popular system in the USA for converting tex to HTML. They load stylesheets from a central server, instead of including them with the compiled package. Christian is talking to Steven Clontz, one of the developers, this week and will report back if anything comes from it.
 
-### Southampton
+**Southampton**
 
 Luke reported that the [[Chrome browser now supports mathml](https://developer.chrome.com/blog/chrome-109-beta/#:~:text=%23-,MathML,-Chrome%20109%20supports)](https://developer.chrome.com/blog/chrome-109-beta/#:~:text=%23-,MathML,-Chrome%20109%20supports).
 
-### Brighton
+**Brighton**
 
 Jill suggested we offer to run another webinar to disseminate like we did at the Jisc Accessibility Clinic in June 2022. We are already disseminating to academics at a [[TALMO](http://talmo.uk/)](http://talmo.uk/) event in March and will consider running something for those supporting academics.
 
-### York
+**York**
 
 Lilian has introduced a disabled student to [[Mathpix](http://mathpix.com/)](http://mathpix.com) to help with notetaking. We would highly recommend having a toolset to introduce to staff and students, eg Chris trying out tex2HTML and Pandoc, Alexandra using R Markdown etc. See Uni of York’s accessible equations website which has been updated.
 
