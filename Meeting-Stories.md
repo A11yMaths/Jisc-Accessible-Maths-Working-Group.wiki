@@ -35,9 +35,9 @@ The ability to output problems only or a problems and solutions file by just cha
 
 [[Sam's blog post explaining the process.](https://www.maths.dur.ac.uk/users/s.m.fearn//blog/)](https://www.maths.dur.ac.uk/users/s.m.fearn//blog/) Sam is happy to be contacted if lecturers have any questions.
 
-## Member updates:
+### Member updates:
 
-### Sheffield
+#### Sheffield
 
 Jenny is doing a research project with their maths department and disabled students to find out what they like and why. Please share any headlines with Jenny if you are doing similar surveys.
 
