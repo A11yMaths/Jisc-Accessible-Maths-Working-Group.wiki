@@ -10,7 +10,7 @@ The aim of this group is to progress accessible mathematical material across the
 
 - Let Jenny or Lilian know if you need access to the [A11ymaths site](https://github.com/A11yMaths) for editing.
 - Let Jenny know if you have surveyed students on what formats they prefer for maths materials.
-- Let Ben and George know if you have any feedback on their [[STEMM minimum standards resource](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/)](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/).
+- Let Ben and George know if you have any feedback on their [STEMM minimum standards resource](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/).
 - Next meeting 20 Feb, Monday, 12.30pm to 1.30pm. Bring an academic/transcriber/student along.
 
 ### Meeting notes:
@@ -25,7 +25,7 @@ Ross Parker demonstrated the Chirun integration on their Blackboard Test Server.
 
 Chirun is pending installation at Southampton Uni, and the website version is being used at Leeds Uni. Christian is planning a rewrite of the LTI integration, but materials are basically hosted on the LTI server.
 
-[[Chirun website](https://chirun.readthedocs.io/en/latest/index.html)](https://chirun.readthedocs.io/en/latest/index.html).
+[Chirun website](https://chirun.readthedocs.io/en/latest/index.html).
 
 ### Pandoc and tex2html with Sam Fearn
 
@@ -33,7 +33,7 @@ Sam demonstrated some code he wrote to enhance the HTML files produced by the Pa
 
 The ability to output problems only or a problems and solutions file by just changing the code when running Pandoc at the command line was seen as a real strength of this approach. Chris Hughes at the Uni of York tried the process and is looking forward to getting some feedback from students who would appreciate being able to look at problem sets on their mobiles or laptops and who also want to choose a serif or sans-serif font. Chris to email Sam who has some code to allow people to choose what the numbering of sections and equations starts at if outputting just chapter 2 etc.
 
-[[Sam's blog post explaining the process.](https://www.maths.dur.ac.uk/users/s.m.fearn//blog/)](https://www.maths.dur.ac.uk/users/s.m.fearn//blog/) Sam is happy to be contacted if lecturers have any questions.
+[Sam's blog post explaining the process.](https://www.maths.dur.ac.uk/users/s.m.fearn//blog/) Sam is happy to be contacted if lecturers have any questions.
 
 ### Member updates:
 
@@ -47,15 +47,15 @@ Christian reviewed PreTeXt which is a popular system in the USA for converting t
 
 **Southampton**
 
-Luke reported that the [[Chrome browser now supports mathml](https://developer.chrome.com/blog/chrome-109-beta/#:~:text=%23-,MathML,-Chrome%20109%20supports)](https://developer.chrome.com/blog/chrome-109-beta/#:~:text=%23-,MathML,-Chrome%20109%20supports).
+Luke reported that the [Chrome browser now supports mathml](https://developer.chrome.com/blog/chrome-109-beta/#:~:text=%23-,MathML,-Chrome%20109%20supports).
 
 **Brighton**
 
-Jill suggested we offer to run another webinar to disseminate like we did at the Jisc Accessibility Clinic in June 2022. We are already disseminating to academics at a [[TALMO](http://talmo.uk/)](http://talmo.uk/) event in March and will consider running something for those supporting academics.
+Jill suggested we offer to run another webinar to disseminate like we did at the Jisc Accessibility Clinic in June 2022. We are already disseminating to academics at a [TALMO](http://talmo.uk/) event in March and will consider running something for those supporting academics.
 
 **York**
 
-Lilian has introduced a disabled student to [[Mathpix](http://mathpix.com/)](http://mathpix.com) to help with notetaking. We would highly recommend having a toolset to introduce to staff and students, eg Chris trying out tex2HTML and Pandoc, Alexandra using R Markdown etc. See Uni of York’s accessible equations website which has been updated.
+Lilian has introduced a disabled student to [Mathpix](http://mathpix.com/) to help with notetaking. We would highly recommend having a toolset to introduce to staff and students, eg Chris trying out tex2HTML and Pandoc, Alexandra using R Markdown etc. See Uni of York’s accessible equations website which has been updated.
 
 ## 14 Nov, 3 - 4 pm
 ### Actions:
