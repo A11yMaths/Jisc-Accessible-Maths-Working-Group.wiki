@@ -8,7 +8,7 @@ The aim of this group is to progress accessible mathematical material across the
 
 ### Actions:
 
-- Let Jenny or Lilian know if you need access to the [[A11ymaths site](https://github.com/A11yMaths)](https://github.com/A11yMaths) for editing.
+- Let Jenny or Lilian know if you need access to the [A11ymaths site](https://github.com/A11yMaths) for editing.
 - Let Jenny know if you have surveyed students on what formats they prefer for maths materials.
 - Let Ben and George know if you have any feedback on their [[STEMM minimum standards resource](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/)](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/).
 - Next meeting 20 Feb, Monday, 12.30pm to 1.30pm. Bring an academic/transcriber/student along.
