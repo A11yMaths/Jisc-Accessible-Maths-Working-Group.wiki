@@ -2,7 +2,55 @@ This is where we create stories about each meeting so that we know what we are t
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 [View our meetings Youtube channel.](https://www.youtube.com/playlist?list=PLb_bMqsQSOIoU9AyVRYCK69ufYmOwoLmr)
-## Next meeting 20 Feb, Monday, 12.30pm to 1.30pm. 
+## Next meeting  2 May 1pm to 2pm
+
+
+## 20 Feb, Monday, 12.30pm to 1.30pm. 
+### Actions:
+
+- Let Jenny or Lilian know if you need access to the [A11ymaths site](https://github.com/A11yMaths) for editing.
+- Jenny to look at the best way to share the questions from the survey
+- Jenny and Lilian to invite [Volker Sorge](mailto:v.sorge@bham.ac.uk) to a future meeting
+- Jenny and Lilian to add the first step suggestions to the git hub
+- Invite our students to talk to each other about accessible materials/to present at one of our sessions.
+- Vote for Luke's idea on Blackboard's idea exchange to include [multiple Latex delimiters support](https://anthology-teachingandlearning.ideas.aha.io/ideas/LEARNO-I-115)
+
+### Updates
+**TALMO** 
+The workshop on 1st March has been postponed. Jenny and Peter will be looking for a new date
+
+**PreteXT**
+Christian has been looking into PreteXT and talking to one of the developers. Source material is written in XML and then processed to produce html, epub, jupyter books and Braille. There’s been a lot of development happening. Has a command line and can now be done directly through github. There is a monthly getting started zoom call and daily problem solving meetings. If writing from scratch it may be worth using from the start but it is not currently something that is likely to be recommended or appropriate for most people.
+
+Side note on Braille - there is movement towards [nemeth braille](https://en.wikipedia.org/wiki/Nemeth_Braille) as the standard, this is used more in the US than the UK at the minute.
+
+**Beamer to HTML**
+For staff who write slides in Beamer a couple of options were suggested:
+- Sam has used RevealJS for writing slides in html directly instead
+- Christian gave the option of using Chirun which will convert to html.
+
+**Student feedback on formats**
+As a group there is a lot of interest in getting student feedback about formats. There is an [unpublished paper from Uni of York.](https://paperpile.com/shared/n0lvdP) and Sam believes colleagues there have done some research too. 
+In Sheffield Jenny is working with the Maths and Stats Help (MASH) team and School of Maths and Statistics (SoMaS) on a piece of research. A Google site has been created ([Student views about maths accessibility](https://sites.google.com/sheffield.ac.uk/maths-and-stats-accessibility/information)) to give students examples of different formats (as many students don’t know about different formats so how do they know what they want) and a chance to feedback. Closes on 31 May so initial results can be shared shortly after with a view to producing a paper.
+Jenny will consult with her project team and open research colleagues about sharing the questions in order for them to be used in other insitituions.
+
+### Discussion
+There was a discussion and suggestions about ideas or recommendations for the first step to getting started with accessible maths (to a learning technologist, a lecturer, disability services, someone working in a maths skills role)? This will be made into a resource on GitHub but in the meantime is available to participants in the messy working doc linked in each event.
+
+### Member updates
+**York**
+Lilian reported that the internal accessible maths working group was very well attended with 9 departments represented. Each department talked about their progress on accessible maths and what further actions they were exploring.
+**Newcastle**
+Christian gave a [talk](https://vimeo.com/792563757) about producing accessible maths notes, focusing on Chirun: 
+Christian running a summer student project looking at accessible material.
+**University of Bath**
+There is a “coalition of the willing” being set up for planning events/resources for Global Accessibility Awareness Day (18th May) (see [Bath’s previous offering](https://teachinghub.bath.ac.uk/global-accessibility-awareness-day-2022/)). Interested in hearing if others in the group are planning anything maths based?
+**University of Southampton**
+Luke recently met with Wiris, who develop the MathType equation editor to showcase some of the issues  and now the idea on Blackboard's idea exchange to include [multiple Latex delimiters support](https://anthology-teachingandlearning.ideas.aha.io/ideas/LEARNO-I-115). [We recently celebrated; semantic alt-text for equations and rendering in *.svg rather than *.png + equations being supported in the Blackboard mobile app.] 
+**UCL** 
+Ben shared that they have uploaded the minimum standards to the [Make Things Accessible site](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/). 
+They are are actively reviewing our Virtual Learning Environment (VLE) Accessibility Reporting provision and have added a requirement on STEMM material support. Will give feedback to this group on this.
+
 
 ## 16 Jan 2023, 3 - 4 pm
 
