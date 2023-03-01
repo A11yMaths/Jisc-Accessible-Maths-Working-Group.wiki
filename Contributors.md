@@ -61,8 +61,11 @@
 * **Twitter handle:** [@LukedInLearning](https://twitter.com/LukedInLearning)
 * **Interests:** My main area of focus is currently improving accessibility, recently supporting the role of Blackboard Ally across the university. I am also exploring creating accessible STEAM using digital tools and platforms. Alongside this, I am very active in the University of Southampton's Social Mobility Network, having taken on the role of treasurer. 
 
-
-
+### Josh Lim
+* **Institution:** University of Bath
+* **Role:** Learning Technologist
+* **Twitter handle:** [@limlearning](https://twitter.com/limlearning)
+* **Interests:** I aim to promote and support staff engagement with tools for STEM, including digital accessibility and inclusion. I maintain/write the University of Bath's [Writing Accessibility Technical Content resources](https://teachinghub.bath.ac.uk/writing-accessible-technical-content/).
 
 ### Template
 * **Institution:**
