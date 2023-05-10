@@ -2,6 +2,44 @@ This is where we create stories about each meeting so that we know what we are t
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 [View our meetings Youtube channel.](https://www.youtube.com/playlist?list=PLb_bMqsQSOIoU9AyVRYCK69ufYmOwoLmr)
+
+## Next meeting  27 June, Tuesday 1-2pm
+
+
+## 2 May 1pm to 2pm
+ 
+### Actions:
+* Jenny and Lilian to invite [Volker Sorge](mailto:v.sorge@bham.ac.uk) to a future meeting
+* Jenny and Lilian to add the first step suggestions to the git hub
+* Let people in your networks know about the joint workshop we are running on the 18th May with [TALMO](http://talmo.uk/events.html)
+* There are two conferences that members of the group might consider submitting to:
+> * [EAMS conference, 19 - 30 June](https://eams.ncl.ac.uk/), deadline for proposals, 12 May.
+> * [Digital Accessibility Nottingham Conference 29 June.](https://xerte.nottingham.ac.uk/play_46879#page1) deadline for proposals 12 May.
+* Check out what is happening with the [LaTeX update](https://www.latex-project.org/news/2023/03/13/latex-dev-1/).
+
+## Welcome to new members - small breakout groups for introductions. 
+Pete Scorey, University of Chester
+Lizzy Harrison, Student at Uni of York
+Jim Tyson, UCL
+Sharon Austin, University of Tampa, Florida
+
+## Discussion
+There have been rumours of more accessible LaTeX outputs by July 2023. There is information about the plan for [LaTeX and automated PDF tagging](https://www.latex-project.org/news/2023/03/13/latex-dev-1/). See also [Tagged and Accessible PDF with LaTeX](https://pdfa.org/presentation/tagged-and-accessible-pdf-with-latex/). This [PDF]( https://pdfa.org/wp-content/uploads/2022/11/1615-Mittelbach.pdf) is embedded inside of those links and has information about targets.
+
+## Member updates
+Updates from group members:
+
+Konstantina from the University of Edinburgh reported that they are creating a Learning Tech team and starting to look into accessibility in maths. 
+University of Chester have been looking at writing a Python program to translate Markdown to PowerPoint slides, but it was not very successful. They are considering trying pandoc.
+Lillian, Cordelia, and Lizzy from the University of York are working on student-led accessibility resources. They are exploring how students can be more accessible, what tools are available for students, what further accessibility features are required/wanted, and how students can help lecturers produce more accessible content. They are also working on coding for students with physical challenges.
+Jim Tyson from UCL is working on Digital Skills Development in general, especially statistical computing and programming. He is currently working on a baseline standard document for Accessible STEM content with Ben Watson and others. He is very keen to move on to the next issue: coding for students with visibility challenges.
+Christian Lawson-Perfect from Newcastle University is working on Chirun accessibility and would appreciate feedback at the next meeting.
+Josh Lim from the University of Bath is coordinating efforts around in-house Global Accessibility Awareness Day events, blogs, and community resources. They are trying to raise the profile of all accessibility, including for STEM, at the University.
+David Hodge from Glasgow Caledonian reported he is participating in a new University-wide accessible workgroup and has planned a workshop in Glasgow on 23rd June, which will give hands-on opportunities to work with RMarkdown (and other tools perhaps). He has recently explored the Xaringan slides approach (an alternative to beamer via rmarkdown) and found it very promising.
+Jenny Hughes from the University of Sheffield is working on the TALMO workshop jointly with Sheffield Hallam and hoping to do more cross Sheffield work on accessibility. They are increasingly advising Jupyter book or R markdown instead of using LaTeX converters for those who are willing to learn a new system. The MASH (maths and stats help) team is moving across to using Jupyter book and creating templates. This is being picked up a bit more in departments as well, with a possibility of using some of the strike fund money to pay GTAs to do remediation of inaccessible resources. They are also getting a few students filling in the survey about formats for accessible notes, but progress is slow.
+Sharon Austin, a new member from the University of Tampa, Florida, U.S., will track any further information on accessible LaTeX tagging that has not already been mentioned at this meeting and add it to this list for the group. At the University of Tampa, she is looking for ways not only to make math content accessible but to preserve the work so that it may be copied from course to course each semester without having to re-add the alternative text descriptions to the math formulas. They found that using the Math Editor in the Content Editor in common LMS’s such as Black
+
+
 ## Next meeting  2 May 1pm to 2pm
 
 
