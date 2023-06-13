@@ -67,6 +67,12 @@
 * **Twitter handle:** [@limlearning](https://twitter.com/limlearning)
 * **Interests:** I aim to promote and support staff engagement with tools for STEM, including digital accessibility and inclusion. I maintain/write the University of Bath's [Writing Accessibility Technical Content resources](https://teachinghub.bath.ac.uk/writing-accessible-technical-content/).
 
+### Ben Watson
+* **Institution:** UCL
+* **Role:** Head of Digital Accessibility
+* **Twitter handle:** 
+* **Interests:** Making accessibility something that everyone feels confident delivering as part of their business as usual. 
+
 ### Template
 * **Institution:**
 * **Role:** 
