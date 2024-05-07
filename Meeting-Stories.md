@@ -3,8 +3,9 @@ This is where we create stories about each meeting so that we know what we are t
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 [View our meetings Youtube channel.](https://www.youtube.com/playlist?list=PLb_bMqsQSOIoU9AyVRYCK69ufYmOwoLmr)
 
-## Next meeting 8 November, Wednesday 3-4pm
+## [New Google Site as of February 2024.](https://sites.google.com/view/accessible-maths/home)
 
+## [8 November, Wednesday 3-4pm meeting notes](https://docs.google.com/document/d/1OVIchVHHLeo7wZcxrd_3hoOHglWeS9ZPab-HLxMYTZQ/edit#heading=h.hxzw2mb2ji8m)
 
 ## 2 May 1pm to 2pm
  
