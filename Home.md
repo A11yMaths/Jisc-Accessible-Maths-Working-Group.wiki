@@ -1,1 +1,1 @@
-Welcome to the JISC-Accessible-Maths-Working-Group wiki! This is where you can find out about the contributors and read our meeting stories.
+Welcome to the old JISC-Accessible-Maths-Working-Group wiki. We are keeping this here as an archive but we now have a [new website](bit.ly/JiscAM) which contains everything here and continues to be updated with new members, meeting notes and resources!
