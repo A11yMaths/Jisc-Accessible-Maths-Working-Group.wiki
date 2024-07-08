@@ -73,6 +73,12 @@
 * **Twitter handle:** 
 * **Interests:** Making accessibility something that everyone feels confident delivering as part of their business as usual. 
 
+### Tucker MacNeill
+* **Institution:** University of Brighton
+* **Role:** Learning Technologist
+* **Twitter handle:** @tmacneil
+* **Interests:** My offical role has only the slightest responsibility towards accessibility, and I think that's a shame.
+
 ### Template
 * **Institution:**
 * **Role:** 
